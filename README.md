@@ -38,7 +38,7 @@ This repository documents my practical work across five courses, progressing fro
   </a>
 </p>
 
-# 01 · Neural Networks and Deep Learning
+# 01 · Neural Networks and Deep Learning 
 
 The first course establishes the foundations of deep learning, beginning with logistic regression and gradually building complete deep neural networks from scratch.
 
