@@ -33,8 +33,8 @@ This repository documents my practical work across five courses, progressing fro
 ## 🎓 Specialization Certificate
 
 <p align="center">
-  <a href="certificates/DL_spec_coursera.pdf">
-    📜 View Deep Learning Specialization Certificate
+  <a href="certificates/DL_specialization_coursera.jpg">
+    <img src="certificates/DL_specialization_coursera.jpg" alt="Deep Learning Specialization Certificate" width="800">
   </a>
 </p>
 
